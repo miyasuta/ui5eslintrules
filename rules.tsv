@@ -1,0 +1,276 @@
+Rule Name	Severity	Options
+fiori-custom/sap-no-global-variable	error
+fiori-custom/sap-no-jquery-device-api	warn
+fiori-custom/sap-no-hardcoded-color	error
+fiori-custom/sap-no-hardcoded-url	error
+fiori-custom/sap-no-localstorage	error
+fiori-custom/sap-no-override-rendering	error
+fiori-custom/sap-no-override-storage-prototype	error
+fiori-custom/sap-no-sessionstorage	error
+fiori-custom/sap-no-ui5base-prop	error
+fiori-custom/sap-message-toast	warn
+fiori-custom/sap-no-ui5-prop-warning	warn
+fiori-custom/sap-no-localhost	warn
+fiori-custom/sap-usage-basemastercontroller	warn
+fiori-custom/sap-no-absolute-component-path	error
+fiori-custom/sap-no-encode-file-service	warn
+fiori-custom/sap-no-dom-insertion	warn
+fiori-custom/sap-cross-application-navigation	warn
+fiori-custom/sap-no-location-usage	warn
+fiori-custom/sap-timeout-usage	warn
+fiori-custom/sap-no-proprietary-browser-api	warn
+fiori-custom/sap-no-dom-access	warn
+fiori-custom/sap-no-history-manipulation	warn
+fiori-custom/sap-no-global-selection	warn
+fiori-custom/sap-no-location-reload	error
+fiori-custom/sap-no-global-event	error
+fiori-custom/sap-no-exec-command	error
+fiori-custom/sap-no-br-on-return	error
+fiori-custom/sap-no-dynamic-style-insertion	error
+fiori-custom/sap-no-element-creation	error
+fiori-custom/sap-no-global-define	error
+fiori-custom/sap-forbidden-window-property	warn
+fiori-custom/sap-no-navigator	error
+fiori-custom/sap-no-inner-html-write	error
+fiori-custom/sap-no-inner-html-access	warn
+fiori-custom/sap-bookmark-performance	warn
+fiori-custom/sap-no-commons-usage	error
+fiori-custom/sap-ui5-no-private-prop	off
+fiori-custom/sap-browser-api-error	off
+fiori-custom/sap-browser-api-warning	warn
+fiori-custom/sap-no-window-alert	off
+fiori-custom/sap-ui5-legacy-jquerysap-usage	warn
+fiori-custom/sap-ui5-global-eval	warn
+fiori-custom/sap-ui5-legacy-factories	warn
+fiori-custom/sap-ui5-forms	warn
+space-before-blocks	off	always
+valid-jsdoc	warn	{"requireReturn":false,"requireParamDescription":true,"requireReturnDescription":true,"requireReturnType":true,"requireParamType":true}
+no-unreachable	warn
+no-regex-spaces	error
+no-shadow	warn
+no-mixed-requires	off	false
+quotes	warn	double, avoid-escape
+space-in-brackets	off	never
+no-return-assign	warn
+max-len	warn	200
+spaced-comment	off
+no-mixed-spaces-and-tabs	off	false
+no-param-reassign	warn
+strict	off
+no-sync	off
+eol-last	off
+generator-star-spacing	off
+no-new-func	error
+constructor-super	off
+no-eval	error
+new-parens	warn
+yoda	warn	never
+no-delete-var	warn
+spaced-line-comment	off	always
+no-ternary	off
+no-nested-ternary	warn
+no-dupe-args	error
+complexity	warn	20
+no-control-regex	error
+no-invalid-regexp	error
+no-catch-shadow	warn
+no-iterator	warn
+no-with	error
+no-spaced-func	warn
+curly	warn	all
+no-debugger	error
+comma-style	off
+no-extend-native	warn
+no-constant-condition	error
+no-redeclare	warn
+one-var	off
+radix	warn
+sort-vars	off
+no-new	warn
+no-obj-calls	error
+accessor-pairs	off
+handle-callback-err	off
+space-before-function-parentheses	off
+space-before-function-paren	off
+lines-around-comment	off
+dot-location	off
+no-bitwise	off
+wrap-iife	warn	any
+comma-spacing	off
+no-floating-decimal	off
+no-underscore-dangle	off
+space-unary-ops	off
+no-restricted-modules	off
+no-alert	error
+no-script-url	warn
+func-style	off	declaration
+max-depth	warn	4
+no-undefined	off
+no-unexpected-multiline	off
+no-dupe-keys	error
+no-loop-func	warn
+no-shadow-restricted-names	warn
+array-bracket-spacing	off
+guard-for-in	warn
+no-process-exit	off
+vars-on-top	off
+no-extra-semi	warn
+space-after-function-name	off
+no-native-reassign	error
+no-process-env	off
+comma-dangle	warn
+no-extra-parens	off
+no-else-return	off
+no-array-constructor	warn
+use-isnan	error
+quote-props	off
+no-multi-str	warn
+object-shorthand	off
+no-throw-literal	warn
+no-var	off
+consistent-return	warn
+no-func-assign	error
+no-self-compare	warn
+operator-assignment	off
+no-new-wrappers	warn
+padded-blocks	off
+no-negated-in-lhs	error
+space-after-keywords	off	always
+no-implied-eval	error
+no-div-regex	off
+no-void	off
+no-extra-bind	warn
+no-unneeded-ternary	off
+generator-star	off
+no-plusplus	off
+no-ex-assign	error
+space-in-parens	off	never
+newline-after-var	off
+default-case	off
+no-lonely-if	off
+no-inner-declarations	error	functions
+max-statements	warn	40
+valid-typeof	error
+key-spacing	off	{"beforeColon":false,"afterColon":true}
+no-inline-comments	off
+semi	error
+no-empty-character-class	warn
+no-empty	warn
+no-proto	warn
+no-new-require	off
+object-curly-spacing	off
+no-continue	off
+no-cond-assign	error
+computed-property-spacing	off
+no-extra-strict	off
+no-octal	warn
+no-new-object	warn
+func-names	off
+no-trailing-spaces	off
+no-irregular-whitespace	error
+consistent-this	warn	that
+camelcase	warn
+space-infix-ops	warn
+no-fallthrough	warn
+no-warning-comments	warn	{"terms":["todo","fixme","xxx"],"location":"start"}
+no-octal-escape	warn
+no-unused-vars	warn	{"args":"none","vars":"all"}
+no-sparse-arrays	error
+operator-linebreak	off
+no-sequences	warn
+no-undef	warn
+eqeqeq	warn
+indent	off
+no-multi-spaces	off
+new-cap	warn	{"capIsNew":false,"newIsCap":true,"properties":true}
+no-console	error
+no-multiple-empty-lines	off	{"max":2}
+max-nested-callbacks	off	2
+no-extra-boolean-cast	warn
+block-scoped-var	off
+no-labels	warn
+no-eq-null	warn
+no-path-concat	off
+no-label-var	warn
+no-use-before-define	warn
+semi-spacing	warn
+linebreak-style	error	unix
+max-params	warn	8
+no-caller	error
+no-lone-blocks	warn
+wrap-regex	off
+no-unused-expressions	error
+dot-notation	warn
+no-undef-init	warn
+brace-style	off	1tbs
+no-duplicate-case	error
+prefer-const	off
+no-empty-class	off
+no-this-before-super	off
+for-direction	error
+getter-return	error
+no-async-promise-executor	error
+no-case-declarations	error
+no-class-assign	error
+no-compare-neg-zero	error
+no-const-assign	error
+no-dupe-class-members	error
+no-dupe-else-if	error
+no-empty-pattern	error
+no-global-assign	error
+no-import-assign	error
+no-loss-of-precision	error
+no-misleading-character-class	error
+no-new-symbol	error
+no-nonoctal-decimal-escape	error
+no-prototype-builtins	error
+no-self-assign	error
+no-setter-return	error
+no-unsafe-finally	error
+no-unsafe-negation	error
+no-unsafe-optional-chaining	error
+no-unused-labels	error
+no-useless-backreference	error
+no-useless-catch	error
+no-useless-escape	error
+require-yield	error
+@typescript-eslint/no-unsafe-call	warn
+@typescript-eslint/no-unsafe-member-access	warn
+@typescript-eslint/no-unsafe-return	warn
+@typescript-eslint/no-unsafe-argument	warn
+@typescript-eslint/no-unsafe-assignment	warn
+@typescript-eslint/await-thenable	error
+@typescript-eslint/ban-ts-comment	error
+@typescript-eslint/ban-types	error
+@typescript-eslint/no-array-constructor	error
+@typescript-eslint/no-base-to-string	error
+@typescript-eslint/no-duplicate-enum-values	error
+@typescript-eslint/no-duplicate-type-constituents	error
+@typescript-eslint/no-explicit-any	error
+@typescript-eslint/no-extra-non-null-assertion	error
+@typescript-eslint/no-floating-promises	error
+@typescript-eslint/no-for-in-array	error
+@typescript-eslint/no-implied-eval	error
+@typescript-eslint/no-loss-of-precision	error
+@typescript-eslint/no-misused-new	error
+@typescript-eslint/no-misused-promises	error
+@typescript-eslint/no-namespace	error
+@typescript-eslint/no-non-null-asserted-optional-chain	error
+@typescript-eslint/no-redundant-type-constituents	error
+@typescript-eslint/no-this-alias	error
+@typescript-eslint/no-unnecessary-type-assertion	error
+@typescript-eslint/no-unnecessary-type-constraint	error
+@typescript-eslint/no-unsafe-declaration-merging	error
+@typescript-eslint/no-unsafe-enum-comparison	error
+@typescript-eslint/no-unused-vars	error
+@typescript-eslint/no-var-requires	error
+@typescript-eslint/prefer-as-const	error
+require-await	off
+@typescript-eslint/require-await	error
+@typescript-eslint/restrict-plus-operands	error
+@typescript-eslint/restrict-template-expressions	error
+@typescript-eslint/triple-slash-reference	error
+@typescript-eslint/unbound-method	error
+no-new-native-nonconstructor	off
+prefer-rest-params	error
+prefer-spread	error
